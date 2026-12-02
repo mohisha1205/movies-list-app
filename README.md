@@ -2,6 +2,10 @@
 
 A React + Vite movie browsing app built for learning, powered by the [Trakt API](https://developer.trakt.tv/).
 
+## Live Demo
+
+[View Live Application](https://movies-list-app-eta.vercel.app/) — Deployed on Vercel.
+
 ## Features
 
 - **Popular Movies**: Fetches and displays trending/popular movies from the Trakt API on the home page.
@@ -14,13 +18,15 @@ A React + Vite movie browsing app built for learning, powered by the [Trakt API]
 - React 19
 - React Router
 - Vite
+- Trakt API
+- Vercel (Deployment)
 
 ## Getting Started
 
 1. Clone the repository:
    ```bash
    git clone https://github.com/mohisha1205/movies-list-app.git
-   cd movie-list-app
+   cd movies-list-app
    ```
 
 2. Install dependencies:
@@ -30,7 +36,7 @@ A React + Vite movie browsing app built for learning, powered by the [Trakt API]
 
 3. Create a `.env` file in the project root and add your Trakt Client ID:
    ```env
-   CLIENT_ID=your_trakt_client_id_here
+   VITE_CLIENT_ID=your_trakt_client_id_here
    ```
 
 4. Start the development server:
